@@ -1,0 +1,250 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fffdf5;
+}
+
+header{
+    background:#ffb347;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.banner{
+    text-align:center;
+    padding:80px 20px;
+    background:#ffd166;
+}
+
+.banner h1{
+    font-size:42px;
+}
+
+.empresa {
+    text-align: center;
+    padding: 30px;
+}
+
+.empresa h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.empresa p {
+    max-width: 800px;
+    margin: 0 auto;
+}                            
+
+.carrossel {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.slider img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.banner p{
+    margin-top:15px;
+}
+
+.orcamento {
+    text-align: center;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.orcamento h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-orcamento {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.coluna {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.coluna label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.coluna input,
+.coluna textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+.servicos {
+    margin-top: 20px;
+}
+
+.servicos p {
+    margin-bottom: 10px;
+}
+
+.servicos .opcao {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 8px 0;
+}
+
+.servicos .opcao input[type="radio"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+.servicos input[type="radio"] {
+    width: auto;
+}
+
+.btn-centro {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-centro button {
+    padding: 12px 40px;
+    font-size: 16px;
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:20px 0;
+}
+
+.galeria img,
+.galeria iframe{
+    width:300px;
+    height:200px;
+}
+
+.botao,
+button{
+    background:#ff8c42;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    
+    gap:10px;
+}
+
+input,
+textarea{
+    padding:10px;
+}
+
+.relatos {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.clientes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.cliente {
+    width: 250px;
+}
+
+.cliente img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cliente p {
+    margin-top: 10px;
+}
+
+footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffb347;
+    padding:20px;
+    text-align:center;
+    margin-top:40px;
+}
+
+footer p{
+    margin:0;
+}
+
+
+.redes a {
+    margin-left: 15px;
+    text-decoration: none;
+    color:black;
+}
+

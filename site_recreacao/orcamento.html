@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Orçamento</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LOGO DA EMPRESA</div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="orcamento.html">Orçamento</a>
+        <a href="#">Contato</a>
+    </nav>
+</header>
+
+<section class="orcamento">
+    <h1>Solicite seu Orçamento</h1>
+
+    <form class="form-orcamento">
+
+        <div class="coluna">
+            <label>Nome:</label>
+            <input type="text" required>
+
+            <label>Telefone:</label>
+            <input type="tel" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Endereço:</label>
+            <input type="text">
+        </div>
+
+        <div class="coluna">
+            <label>Data do Evento:</label>
+            <input type="date">
+
+            <label>Tipo de Evento:</label>
+            <input type="text" placeholder="Aniversário, Gincana, Piquenique...">
+
+            <label>Observações:</label>
+            <textarea rows="5"></textarea>
+
+            <div class="servicos">
+                <p>Tipo de Serviço:</p>
+
+                <label class="opcao">
+                    <input type="radio" name="servico">
+                    Teatro
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="servico">
+                    Brinquedos
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="servico">
+                    Apresentação Educativa
+                </label>
+            </div>
+        </div>
+
+    </form>
+
+    <div class="btn-centro">
+        <button type="submit">Solicitar</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>Contato: Telefone | Email | WhatsApp</p>
+
+    <div class="redes">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+    </div>
+</footer>
+
+</body>
+</html>
